@@ -1,0 +1,3 @@
+ocal AI Academic Assistant answers questions about an academic or policy document, demonstrated on India's National Education Policy 2020. It uses Retrieval-Augmented Generation (RAG): PyMuPDF extracts the text, BM25 retrieves the three most relevant passages, and a quantized Qwen2.5-0.5B model running through llama.cpp writes a short answer. A Streamlit interface shows the answer with its source pages.
+
+After the initial downloads, it runs on the laptop's CPU with no paid API or cloud inference. The project includes a 25-question evaluation set comparing TF-IDF retrieval with BM25. Its main limitations are that keyword search can miss differently worded questions, the small model can give wrong answers, and scanned PDFs aren't supported.
